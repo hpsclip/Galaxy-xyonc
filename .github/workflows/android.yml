@@ -23,8 +23,8 @@ jobs:
       - name: Publish APK
         uses: softprops/action-gh-release@v2
         with:
-          tag_name: android-v0.1.0
-          name: Galaxy XYONC Android v0.1.0
+          tag_name: android-${{ github.run_number }}
+          name: Galaxy XYONC Android build ${{ github.run_number }}
           files: app/build/outputs/apk/debug/app-debug.apk
           make_latest: true
         env:
